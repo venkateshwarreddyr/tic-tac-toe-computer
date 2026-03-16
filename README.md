@@ -1,4 +1,3 @@
 # tic-tac-toe-computer
-# demo
-# https://venkateshwar-1996.github.io/tic-tac-toe-computer
 
+Tic-tac-toe game with an AI computer opponent, built with React.
